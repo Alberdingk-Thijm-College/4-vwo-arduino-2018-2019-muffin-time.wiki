@@ -1,6 +1,6 @@
 ## We gaan het hebben over de volgende dingen:
 * _Algemene informatie_
-* _De logica_
+* _[Logica](logica)_
 * _Welke manieren gebruiken we_
 
 
