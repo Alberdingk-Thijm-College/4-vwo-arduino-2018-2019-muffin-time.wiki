@@ -5,3 +5,6 @@ We zijn officieel begonnen met de opdracht vandaag. Danian was druk bezig gewees
 
 ### Vr 18 jan.
 Danian en Daniel zijn aan het begin van de les bezig geweest met het schrijven van de code met hulp van de code die Robert voor de les had geschreven. Daniel en Danian hadden wat problemen aan het begin. er zat uiteindelijk een klein dom foutje in de code. Danian is daarna bezig geweest met een functie schrijven voor de rode lampjes. Daniel ging hem daarmee helpen. Robert heeft met hun meegekeken. 
+
+### Vr 25 jan.
+Aan het begin van de les hebben we besproken wat we zouden doen deze les. Danian is bezig gegaan met het visualiseren van de stoplichten. Robert en Daniel zijn bezig gegaan met de code. Robert en Daniel wisten ervoor te zorgen dat een stoplicht groen werdt terwijl de andere rood bleven. Maar, het was erg onduidelijk om te zien welke lampjes bij welk stoplicht behoorden. Dus heeft Robert de layout van de arduino veranderd zodat alles makkelijker is om te herkennen. Rode draadjes gaan naar rode lampjes. 
