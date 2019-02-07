@@ -19,7 +19,7 @@ De volgorde van welk stoplicht aangaat wordt ook in een array opgeslagen. Op ple
 ### Werking van het voetgangerssysteem
 De voetgangersopdracht gebruikt één knop. Elke keer dat er van stoplicht verandert wordt, checkt het systeem of de voetgangersknop ingedrukt is. Het systeem zet dan voetgangermodus aan. Wanneer voetgangermodus niet aan staat, zullen de stopplichten elkaar afwisselen. Wanneer voetgangermodus geactiveerd is, dan zullen alle stoplichten op rood staan, behalve het voetgangerstoplicht, wat op groen staat. Dit betekent dat alle voetgangers in één keer over kunnen steken.
 
-![voetgangerssysteem](https://i.imgur.com/S5T6kLs.png)
+![voetgangerssysteem](https://i.imgur.com/tqUdG5C.png)
 
 ### Werking van het buslijnsysteem
 Net als bij de voetgangersopdracht, wordt hier maar één knop gebruikt. Bij meneer vd Weiden werd gespecifeerd dat er twee knoppen bestaan moeten. Dit is bij ons niet het geval, omdat dit niet tegen ons gezegd is en niet in de opdracht staat. Elke keer dat er een stoplicht verandert wordt, checkt het systeem of de buslijnknop is ingedrukt. Het zal alle stoplichten op rood zetten, behalve het stoplicht dat als volgende aan de beurt is. Stel, stoplicht 3 is als volgende aan de beurt, en je moet via stoplicht 3 naar je eindbestemming komen als bus, dan houd je na stoplicht 2 de knop ingedrukt. Wanneer de knop ingedrukt wordt, zal de buslijnmodus aangezet worden. Wanneer de buslijnmodus uit staat, dan zullen alle stoplichten normaal functioneren zoals er van ze verwacht wordt. Wanneer de buslijnmodus aan is, dan zullen alle stoplichten rood kleuren, behalve één. Ook zal het buslijnstoplicht op groen gaan.
