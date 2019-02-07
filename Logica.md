@@ -18,6 +18,7 @@ De volgorde van welk stoplicht aangaat wordt ook in een array opgeslagen. Op ple
 
 ### Werking van het voetgangerssysteem
 De voetgangersopdracht gebruikt één knop. Elke keer dat er van stoplicht verandert wordt, checkt het systeem of de voetgangersknop ingedrukt is. Het systeem zet dan voetgangermodus aan. Wanneer voetgangermodus niet aan staat, zullen de stopplichten elkaar afwisselen. Wanneer voetgangermodus geactiveerd is, dan zullen alle stoplichten op rood staan, behalve het voetgangerstoplicht, wat op groen staat. Dit betekent dat alle voetgangers in één keer over kunnen steken.
+
 ![voetgangerssysteem](https://i.imgur.com/S5T6kLs.png)
 
 ### Werking van het buslijnsysteem
