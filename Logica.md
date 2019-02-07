@@ -23,3 +23,5 @@ De voetgangersopdracht gebruikt één knop. Elke keer dat er van stoplicht veran
 
 ### Werking van het buslijnsysteem
 Net als bij de voetgangersopdracht, wordt hier maar één knop gebruikt. Bij meneer vd Weiden werd gespecifeerd dat er twee knoppen bestaan moeten. Dit is bij ons niet het geval, omdat dit niet tegen ons gezegd is en niet in de opdracht staat. Elke keer dat er een stoplicht verandert wordt, checkt het systeem of de buslijnknop is ingedrukt. Het zal alle stoplichten op rood zetten, behalve het stoplicht dat als volgende aan de beurt is. Stel, stoplicht 3 is als volgende aan de beurt, en je moet via stoplicht 3 naar je eindbestemming komen als bus, dan houd je na stoplicht 2 de knop ingedrukt. Wanneer de knop ingedrukt wordt, zal de buslijnmodus aangezet worden. Wanneer de buslijnmodus uit staat, dan zullen alle stoplichten normaal functioneren zoals er van ze verwacht wordt. Wanneer de buslijnmodus aan is, dan zullen alle stoplichten rood kleuren, behalve één. Ook zal het buslijnstoplicht op groen gaan.
+
+![buslijnsysteem](https://i.imgur.com/r42Rdni.png)
