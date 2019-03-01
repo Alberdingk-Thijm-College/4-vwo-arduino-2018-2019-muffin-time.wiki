@@ -30,11 +30,11 @@ Net als bij de voetgangersopdracht, wordt hier maar één knop gebruikt. Bij men
 
 ### Pin-outs van de Arduino
 Pinouts zijn de nummers waar kabels aangesloten zijn op de Arduino. Aan het begin van onze code worden variabelen aangemaakt voor de pinouts. Op deze manier kun je de variabelen makkelijk wijzigen, en hoef je niet door de hele code te zoeken.
-'''C++
+```C++
  int stoplicht[4][2] = {
     {3, 2},   //Stoplict 1
     {5, 4},   //Stoplicht 2
     {7, 6},   //Stoplicht 3
     {9, 8}};  //Stoplicht 4
-'''
+```
 De pinouts staan ineen array in een array, ook wel een matrix genoemd. Elk getal aan de linkerkant(bijv. stoplicht[0][0]) is een rood stoplicht. Elk stoplicht aan de rechterkant(bijv. stoplicht[3][1]) is groen.
