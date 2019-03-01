@@ -32,7 +32,7 @@ Net als bij de voetgangersopdracht, wordt hier maar één knop gebruikt. Bij men
 Pinouts zijn de nummers waar kabels aangesloten zijn op de Arduino. Aan het begin van onze code worden variabelen aangemaakt voor de pinouts. Op deze manier kun je de variabelen makkelijk wijzigen, en hoef je niet door de hele code te zoeken.
 ```C++
  int stoplicht[4][2] = {
-    {3, 2},   //Stoplict 1
+    {3, 2},   //Stoplicht 1
     {5, 4},   //Stoplicht 2
     {7, 6},   //Stoplicht 3
     {9, 8}};  //Stoplicht 4
